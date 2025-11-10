@@ -1,0 +1,184 @@
+body.light body {
+  margin: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #fdfdfd;
+  color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body.light .switch {
+  position: relative;
+  display: inline-block;
+  width: 80px;
+  height: 34px;
+}
+body.light .switch .switch-theme {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  background-color: #e0f7fa;
+  transition: background-color 0.3s, transform 0.2s;
+}
+body.light .switch .switch-theme i {
+  color: #ffa500;
+  font-size: 1.5rem;
+}
+body.light .calculator-wrapper {
+  display: grid;
+  grid-template-columns: auto 200px;
+  gap: 20px;
+  align-items: start;
+}
+body.light .calculator-wrapper .calculator-history {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+body.light .calculator-wrapper .calculator-history .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+body.light .calculator-wrapper .calculator-history .header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+body.light .calculator-wrapper .calculator-history .header button {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #dc3545;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+body.light .calculator-wrapper .calculator-history .header button:hover {
+  background-color: #c82333;
+}
+body.light .calculator-wrapper .calculator-history ul {
+  list-style: none;
+  padding: 0;
+}
+body.light .calculator-wrapper .calculator-history ul li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 1rem;
+  color: #555;
+}
+body.light .calculator {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  justify-items: center;
+}
+body.light .calculator .calculator-types {
+  display: flex;
+  gap: 10px;
+}
+body.light .calculator .calculator-types button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #4dabf7;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+body.light .calculator .calculator-types button:hover {
+  background-color: #2196f3;
+}
+body.light .calculator .calculator-screen {
+  width: 100%;
+  max-width: 320px;
+  height: 60px;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  font-size: 1.5rem;
+  padding: 0 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow-x: auto;
+  margin-bottom: 10px;
+  box-shadow: inset 0 0 5px #ccc;
+}
+body.light .calculator .calc-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 2rem;
+}
+body.light .calculator .calc-container .calculator-controls {
+  display: grid;
+  grid-template-columns: repeat(2, 60px);
+  gap: 10px;
+  margin-top: 10px;
+}
+body.light .calculator .calc-container .calculator-controls button {
+  background-color: #ff8a65;
+  border: 1px solid #ff7043;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+body.light .calculator .calc-container .calculator-controls button:hover {
+  background-color: #f4511e;
+}
+body.light .calculator .calc-container .numbers-container {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  grid-auto-rows: 60px;
+  gap: 10px;
+}
+body.light .calculator .calc-container .numbers-container button.number {
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #333;
+  transition: background-color 0.2s, transform 0.1s;
+}
+body.light .calculator .calc-container .numbers-container button.number:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.05);
+}
+body.light .calculator .calc-container .operators-container {
+  display: grid;
+  grid-template-columns: repeat(4, 50px);
+  grid-auto-rows: 50px;
+  gap: 10px;
+}
+body.light .calculator .calc-container .operators-container button.operator {
+  background-color: #ffd54f;
+  border: 1px solid #ffca28;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #333;
+  transition: background-color 0.2s, transform 0.1s;
+}
+body.light .calculator .calc-container .operators-container button.operator:hover {
+  background-color: #ffc107;
+  transform: scale(1.05);
+}
